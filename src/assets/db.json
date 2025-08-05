@@ -1,0 +1,78 @@
+{
+  "employees": [
+    {
+      "id": "2",
+      "name": "Med Mahmoud",
+      "position": "developeur"
+    },
+    {
+      "id": "3",
+      "name": "Mariem",
+      "position": "ingeniere"
+    },
+    {
+      "id": "4",
+      "name": "fatimetou",
+      "position": "ingeniere"
+    },
+    {
+      "id": "5",
+      "name": "Ahmed",
+      "position": "Docteur"
+    },
+    {
+      "id": "tst",
+      "name": "tt",
+      "position": "t"
+    }
+  ],
+  "departement": [
+    {
+      "id": "3",
+      "name": "GRHhh",
+      "filiere": "3"
+    },
+    {
+      "id": "4",
+      "name": "medcine",
+      "filiere": "8"
+    },
+    {
+      "id": "5",
+      "name": "langue",
+      "filiere": "3"
+    },
+    {
+      "id": "6",
+      "name": "comptabilite",
+      "filiere": "2"
+    }
+  ],
+  "medcine": [
+    {
+      "id": "1",
+      "name": "Ahmed",
+      "position": "doctor"
+    },
+    {
+      "id": "2",
+      "name": "Aichetou",
+      "position": "doctor"
+    },
+    {
+      "id": "3",
+      "name": "fatimetou",
+      "position": "doctor"
+    },
+    {
+      "id": "4",
+      "name": "Mariem",
+      "position": "doctor"
+    },
+    {
+      "id": "5",
+      "name": "Mouhamed",
+      "position": "doctor"
+    }
+  ]
+}

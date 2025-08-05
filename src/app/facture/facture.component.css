@@ -1,0 +1,37 @@
+.div1{
+
+    margin-left: 130px;
+    padding: 20px;
+    margin-top: 100px;
+    margin-bottom: 50px;
+    background-color:white;
+    width: 80%;
+    height: fit-content;
+    justify-content: center;
+    border-radius: 10px;
+    box-shadow: 0 0 30px 5px rgba(0, 0, 0, 0.15);
+}
+.div2{
+    display: flex ;
+    margin: 20px;
+    margin-bottom: 10px;
+}
+
+.div3{
+    display: flex;
+    margin: 30px;
+    margin-top: 60px;
+}
+
+h6{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+p{
+    font-size: small;
+}
+h3{
+    font-size: large;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 20px;
+    margin-bottom: 40px;
+}

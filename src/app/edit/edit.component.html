@@ -1,0 +1,22 @@
+<div class="container">
+
+    <form (ngSubmit)="update()"   [formGroup]="userForm">
+      <div class="row">
+        <label for="">ID</label>
+        <input type="text" class="form-control" formControlName="id">
+      </div>
+      <div class="row">
+        <label for="">Name</label>
+        <input type="text" class="form-control" formControlName="name">
+      </div>
+      <div class="row">
+        <label for="">Position</label>
+        <input type="text" class="form-control" formControlName="position">
+      </div>
+      <div class="row">
+        <!-- <div  class="btn btn-success" (click)="onSaveEmploye()">Update</div> -->
+        <button type="submit" class="btn btn-success" >Update</button>
+        <!-- <button type="submit" class="btn btn-success" >Update</button> -->
+      </div>
+    </form>
+  </div>

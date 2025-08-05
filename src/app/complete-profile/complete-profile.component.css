@@ -1,0 +1,434 @@
+.navbar {
+    justify-content: space-between;
+    display: flex;
+    width: 97%;
+    height: 90px;
+    padding: 12px;
+    border-radius: 6px;
+    margin: 20px;  
+    flex-wrap: wrap;
+    background-color: #FFFFFF;
+
+}
+.navbar ul{
+    display: flex;
+    gap: 2rem;
+    margin-top: 17px;
+    margin-left: 40px;
+}
+.navbar ul li{
+    list-style-type: none;
+}
+.navbar ul li a{
+    text-decoration: none;
+    color: #828297;
+    font-size: 16px;
+}
+.navbar ul li a:hover{
+    color: #0071BC;
+}
+/* .navbar ul li .active{
+    color: #0071BC;
+} */
+.navbar .logo {
+    margin: 8px;
+    color: #242424;
+    letter-spacing: 1px;
+    font-size: 25px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.navbar .logo a{
+    color: whitesmoke;
+    text-decoration: none;
+    font-size: 25px;
+}
+.navbar .logo a:hover{
+    color: aqua;
+}
+.btn-1 {
+    border: none;
+    background: #FFFFFF;
+    color: #000000;
+    font-size: 20px;
+    font-family: serif;
+    margin-left: 40px;
+}
+.btn-1:hover{
+    color: #0071BC;
+}
+
+
+.button {
+    margin-right: 10px;
+    --primary-color: #0071BC;
+    --secondary-color: #fff;
+    --hover-color: #195c89;
+    --arrow-width: 10px;
+    --arrow-stroke: 2px;
+    width: 120px;
+    box-sizing: border-box;
+    border: 0;
+    border-radius: 8px;
+    color: var(--secondary-color);
+    padding: 1em 1.8em;
+    background: var(--primary-color);
+    display: flex;
+    transition: 0.2s background;
+    align-items: center;
+    gap: 0.6em;
+    font-weight: bold;
+  }
+  
+  .button .arrow-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .button .arrow {
+    margin-top: 1px;
+    width: 90px;
+    background: var(--primary-color);
+    height: var(--arrow-stroke);
+    position: relative;
+    transition: 0.2s;
+  }
+  
+  .button .arrow::before {
+    content: "";
+    box-sizing: border-box;
+    position: absolute;
+    border: solid var(--secondary-color);
+    border-width: 0 var(--arrow-stroke) var(--arrow-stroke) 0;
+    display: inline-block;
+    top: -3px;
+    right: 3px;
+    transition: 0.2s;
+    padding: 3px;
+    transform: rotate(-45deg);
+  }
+  
+  .button:hover {
+    background-color: var(--hover-color);
+  }
+  
+  .button:hover .arrow {
+    background: var(--secondary-color);
+  }
+  
+  .button:hover .arrow:before {
+    right: 0;
+  }
+
+
+  .input_container {
+    
+    height: fit-content;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .label-field {
+    
+    color: #151717;
+    font-weight: 600;
+    
+    margin-top: 20px;
+  }
+  
+  .input-field {
+    width: 500px;
+    height: 40px;
+    padding: 7px 0 7px 10px;
+    border-radius: 8px;
+    outline: none;
+    border: 1px solid #e5e5e5;
+    filter: drop-shadow(0px 1px 0px #efefef)
+      drop-shadow(0px 1px 0.5px rgba(239, 239, 239, 0.5));
+    transition: all 0.3s cubic-bezier(0.15, 0.83, 0.66, 1);
+  }
+  .input-field::placeholder{
+    top: 20px;
+    font-size: 0.9em;
+  }
+  ::placeholder {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  }
+
+  select::after {
+    content: ''; /* Unicode character for downward arrow */
+    position: absolute;
+    top: 50%;
+    right: 10px; /* Adjust as needed */
+    transform: translateY(-50%);
+    pointer-events: none; /* Ensure the arrow is not selectable */
+  }
+
+  .categorie{
+    font-size: 16px;
+    width: 500px;
+    height: 40px;
+    padding: 7px 0 7px 10px;
+    border-radius: 8px;
+    outline: none;
+    border: 1px solid #e5e5e5;
+    filter: drop-shadow(0px 1px 0px #efefef)
+      drop-shadow(0px 1px 0.5px rgba(239, 239, 239, 0.5));
+    transition: all 0.3s cubic-bezier(0.15, 0.83, 0.66, 1);
+  }
+  
+  .input-field:focus {
+    border: 1px solid transparent;
+    box-shadow: 0px 0px 0px 2px #242424;
+    background-color: transparent;
+  }
+
+  .sign-in_btn {
+    margin-top: 20px;
+    width: 100%;
+    height: 40px;
+    border: 0;
+    background:  #0071BC;
+    border-radius: 7px;
+    outline: none;
+    color: #ffffff;
+    cursor: pointer;
+  }
+
+  .sign-in_btn:hover{
+    background-color: #115DFC;
+  }
+
+  .signin {
+    
+    font-size: 14px;
+  }
+  
+  .signin {
+    text-align: center;
+    margin-top: 20px;
+  }
+  
+  .signin a {
+    color: #0071BC;
+    text-decoration: none;
+  }
+  
+  .signin a:hover {
+    font-family: Outfit;
+    
+  }
+
+  .body{
+    display: flex;
+    background-color: #ffffff;
+    border-radius: 10px;
+    margin: 30px;
+    padding: 10px;
+    padding-top: 0px;
+    padding-bottom: 40px;
+    margin-top: 50px;
+    margin-bottom: 80px;
+    padding-left: 40px;
+  }
+
+  .body h2{
+    position: absolute;
+    text-align: center;
+    margin-left: 350px;
+    font-weight: 600;
+    font-family: system-ui ;
+    
+  }
+  .body img {
+    width: 550px;
+    height: fit-content;
+    margin-left: 90px;
+    margin-top: 20px;
+  }
+
+  .container{
+    margin-top: 50px;
+  }
+
+  .container h5{
+    font-size: 23px;
+    font-weight: 600;
+    font-family: system-ui ;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif ;
+    line-height: 70px;
+  }
+
+
+
+
+  .social-buttons {
+    margin-left: -240px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: none;
+    box-shadow: 0px 0px 15px #00000027;
+    border-radius: 5em;
+  }
+  
+  .social-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin: 0 5px;
+    background-color: #fff;
+    box-shadow: 0px 0px 4px #00000027;
+    transition: 0.3s;
+  }
+  
+  .social-button:hover {
+    background-color: #f2f2f2;
+    box-shadow: 0px 0px 6px 3px #00000027;
+  }
+  
+  .social-buttons svg {
+    transition: 0.3s;
+    height: 20px;
+  }
+  
+  .facebook {
+    background-color: #3b5998;
+  }
+  
+  .facebook svg {
+    fill: #f2f2f2;
+  }
+  
+  .facebook:hover svg {
+    fill: #3b5998;
+  }
+  
+  .github {
+    background-color: #00acee;
+  }
+  
+  .github svg {
+    width: 25px;
+    height: 25px;
+    fill: #f2f2f2;
+  }
+  
+  .github:hover svg {
+    fill: #333;
+  }
+  
+  .linkedin {
+    background-color: #0077b5;
+  }
+  
+  .linkedin svg {
+    fill: #f2f2f2;
+  }
+  
+  .linkedin:hover svg {
+    fill: #0077b5;
+  }
+  
+  .instagram {
+    background-color: #c13584;
+  }
+  
+  .instagram svg {
+    fill: #f2f2f2;
+  }
+  
+  .instagram:hover svg {
+    fill: #c13584;
+  }
+  
+
+.footer{
+    display: flex;
+    height: 240px;
+    background-color: #060640;
+    color: white;
+    padding: 50px;
+    padding-right: 5px;
+    
+}
+.f1{
+    /* margin-right: 100px; */
+    width: 430px;
+}
+.f1 h1{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-bottom: 17px;
+}
+.f1 p{
+    font-size: 14px;
+    font-family: Brush Script;
+}
+.f2{
+    margin-right: 110px;
+    margin-left: 10px;
+    margin-top: 10px;
+    width: fit-content;
+}
+
+.f2 h4 {
+    font-size: 18px;
+    color: #FFFFFF;
+    font-weight: 300;
+    margin-bottom: 20px;
+    position: relative;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.f2 h4::before{
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -10px;
+    background-color: #e91e63;
+    height: 2px;
+    box-sizing: border-box;
+    width: 40px;
+}
+.f2 ul li:not(:last-child) {
+    margin-bottom: 12px;
+    
+}
+.f2 ul {
+    list-style-type: none;
+}
+.f2 ul li a{
+    margin-left: -25px;
+    font-size: 16px;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: 100;
+    color: #bbbbbb;
+    display: block;
+    transition: all 0.3s ease;
+}
+.f2 ul li a:hover{
+    color: #FFFFFF;
+    padding-left: 10px;
+}
+
+.fin{
+    background-color: #000020;
+    padding: 10px;
+    display: flex;
+    color: white;
+    padding-left: 50px;
+    padding-top: 20px;
+}
+.fin p{
+    font-size: 13px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.p9{
+    margin-left: 800px;
+}
